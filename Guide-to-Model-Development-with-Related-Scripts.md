@@ -15,7 +15,7 @@ In addition, methods and/or scripts for running the tests using either SAS, Pyth
 
 The below flow chart illustrates the stages of validation for a time series model. Anywhere along the validation process that a ***NO*** is encountered, a Validator should expect to see the remediation steps under the ***NO*** umbrella taken by the developer to avoid notable **Model Risk**.
 
-![Time Series Validation Process Flow](https://github.kdc.capitalone.com/github-enterprise-assets/0000/3443/0002/0177/c20b9bd6-2f30-11e6-9603-1f4a45226445.png)
+![Time Series Validation Process Flow](https://cloud.githubusercontent.com/assets/19748694/16044263/c8acdf98-3211-11e6-8deb-b64291284247.png)
 
 ##Code for Running Time Series Tests
 ####SAS Syntax for Tests

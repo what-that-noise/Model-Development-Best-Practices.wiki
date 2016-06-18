@@ -17,7 +17,7 @@ For basic regression analysis, by which I mean "not time series data that requir
 _________________________________________________________________________
 ###(1) Linear in Parameters
 
-![Linear in Parameters](https://github.kdc.capitalone.com/github-enterprise-assets/0000/3443/0002/0015/05a28e3c-2d8c-11e6-99be-38abf87a279b.png)
+![Linear in Parameters](https://cloud.githubusercontent.com/assets/19748694/16044323/fc7e3268-3211-11e6-8100-893bbc2ca58c.png)
 
 The model is a linear function of independent variables. This does not mean the independent variables are linear, they can have as many curves as you like - this means the coefficients/Betas of the model are linear, not squared, not cubed, not raised to the power of another coefficient. 
 
@@ -30,7 +30,7 @@ No independent variables are constant (i.e. the same value for all observations)
 
 ###(4) Zero Conditional Mean of Error Term 
 
-![Zero Conditional Mean of Error Term](https://github.kdc.capitalone.com/github-enterprise-assets/0000/3443/0002/0016/36e5c81a-2d8c-11e6-9260-e031b1be86fa.png)
+![Zero Conditional Mean of Error Term](https://cloud.githubusercontent.com/assets/19748694/16044331/06a05ef6-3212-11e6-9a97-f7c47d539178.png)
 
 The Error must have an expected value of 0 for all values of explanatory variables. This implies all independent variables needed to predict an outcome variable, Y, are included in the model. In addition, all independent variables are *exogenous* as they are not influenced by any other part of the model. If they were otherwise they would be called *endogenous*.
 
@@ -44,8 +44,7 @@ This intuitively means the model's inaccuracy will be approximately the same reg
 
 
 
-![Example of Non-homoscedastic errors](https://github.kdc.capitalone.com/github-enterprise-assets/0000/3443/0002/0014/997670ea-2d89-11e6-86b0-83ca302a8230.png)
-
+![Example of Non-homoscedastic errors](https://cloud.githubusercontent.com/assets/19748694/16044298/e24c4b46-3211-11e6-82e4-b117d07bc46e.png)
 **No Good!**
 
 

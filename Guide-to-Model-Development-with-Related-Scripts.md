@@ -7,7 +7,7 @@ In addition, methods and/or scripts for running the tests using either SAS, Pyth
 
 
 ##Standard Set of Tests by Model Class
-![Standard Tests by Class](https://github.kdc.capitalone.com/github-enterprise-assets/0000/3443/0002/0143/a1672d94-2f19-11e6-8fc9-836e38379d11.png)
+![Standard Tests by Class](https://cloud.githubusercontent.com/assets/19748694/16172789/74868938-355d-11e6-9533-215faf04e7c3.png)
 
 
 

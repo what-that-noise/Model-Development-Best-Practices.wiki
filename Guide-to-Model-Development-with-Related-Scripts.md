@@ -149,6 +149,12 @@ Het_test = pd.DataFrame(list(zip(name,test)))
 print(Het_test)
 
 """
+Calculate Heteroscedasticity Robust P-Values if model fails above test
+"""
+Hetero_Rob = results.get_robustcov_results(cov_type='HC1')
+print(Hetero_Rob.summary())
+
+"""
 Linearity Test: The Null hypothesis is that the regression is correctly modeled as linear.
 Can use either Harvey-Collier test or Rainbow test
    ---Rainbow test sometimes works when Harvey-Collins test gives linear algebra errors
@@ -167,11 +173,33 @@ lin_test = pd.DataFrame(list(zip(name,test)))
 print(lin_test)
 
 """
-Breusch - Godfrey serial Correlation test for lagged Dependent variables
+Breush - Godfrey serial Correlation test for lagged DV
 tests null of non-correlated errors up to number of lags equal to 'nlags' 
 """
 name = ['t value', 'p value', 'F test', 'p value']
 test = acorr_breush_godfrey(results, nlags=1)
 acorr_test = pd.DataFrame(list(zip(name,test)))
 print(acorr_test)
+
+"""
+Plot Scripts 
+   -note, linspace() creates a set of x values for plotting purposes with 
+      the parameters:(start value,finish value,# observ) where "# observ" should be
+	  # of observations 'n' in the model
+"""
+
+# Actual Vs Predicted
+
+x1 = np.linspace(1,50,50)
+fig, ax = plt.subplots()
+ax.plot(x1, y, 'o', label="Data Points")
+ax.plot(x1, y, 'b-', label="Actual")
+ax.plot(x1, yhat, 'r', label="OLS Pred")
+ax.legend(loc="best")
+
+#Miscellaneous Plots
+plt.plot(x, y, 'bo') # blue scatter of 'o's for x vs y 
+plt.plot(x, y, 'ro') # red scatter
+plt.plot(x, y, 'b-') # blue line
+plt.hist(x, bins=10, color='g' ) # green Histogram of variable 'x' with 10 bins
  ```
